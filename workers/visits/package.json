@@ -17,7 +17,7 @@
     "migrate": "wrangler d1 migrations apply securitysolution-visits --remote"
   },
   "devDependencies": {
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "wrangler": "4.150.0"
   },
   "allowScripts": {
